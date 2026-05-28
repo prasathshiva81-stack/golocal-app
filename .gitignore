@@ -1,0 +1,26 @@
+# Environment files
+.env
+.env.*
+
+# Secrets
+google-services.json
+GoogleService-Info.plist
+
+# Flutter/Dart
+.dart_tool/
+.pub/
+build/
+
+# IDE files
+.vscode/
+.idea/
+*.iml
+
+# Logs
+*.log
+
+# Mac files
+.DS_Store
+
+.flutter-plugins
+.flutter-plugins-dependencies
